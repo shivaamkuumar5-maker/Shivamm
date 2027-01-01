@@ -1,35 +1,34 @@
 {
-  "config_version": 2,
+  "config_version": 3,
   "app_info": {
     "latest_version_code": 1,
     "latest_version_name": "1.0",
     "is_mandatory": false,
     "is_app_active": true,
-    "target_year": 0,
+    "target_year": 2027,
     "maintenance_title": "Scheduled Server Upgrade",
-    "maintenance_message": "We are upgrading our YouTube SEO & AI engines. Please check back in a few minutes.",
+    "maintenance_message": "Hum TuberankAI ko 2027 YouTube Algorithm aur naye fast AI servers ke liye upgrade kar rahe hain. Kripya thodi der baad wapas aayein.",
     "maintenance_cta_url": "",
     "maintenance_cta_label": "Check Status / Download",
-    "update_title": "New Algorithm & Feature Update Available!",
-    "update_message": "A faster SEO engine and improved YouTube growth tools are ready. Download the latest release now.",
+    "update_title": "2027 Algorithm & Speed Update Available!",
+    "update_message": "Naya fast Zero-Key AI engine, 2027 SEO psychology rules aur improved tools ready hain. Latest version abhi download karein.",
     "download_url": "https://github.com/shivaamkuumar5-maker/Shivamm/releases",
     "download_button_label": "Download Latest App"
   },
   "announcement_banner": {
-    "enabled": false,
-    "banner_id": "banner_v1",
-    "title": "",
-    "message": "",
-    "action_label": "",
-    "action_target": ""
+    "enabled": true,
+    "banner_id": "banner_jan_2027_v3",
+    "title": "Happy New Year 2027 Creators!",
+    "message": "Naya 2027 Algorithm SEO Engine aur fast Zero-Key AI servers live ho chuke hain. Aaj ka viral topic abhi test karein!",
+    "action_label": "Try SEO Now",
+    "action_target": "tab:2"
   },
   "ai_router": {
     "custom_proxy_url": "",
     "pollinations_endpoint": "https://text.pollinations.ai/openai",
     "pollinations_models": [
-      "openai",
-      "mistral",
-      "qwen"
+      "openai-fast",
+      "openai"
     ],
     "llm7_endpoint": "https://api.llm7.io/v1/chat/completions",
     "llm7_model": "default",
@@ -38,31 +37,34 @@
     "ovh_endpoint": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/chat/completions",
     "ovh_models": [
       "Qwen3.8-27B",
-      "Meta-Llama-3_3-70B-Instruct"
+      "gpt-oss-120b",
+      "gpt-oss-20b",
+      "Meta-Llama-3_3-70B-Instruct",
+      "Qwen3.5-9B"
     ],
     "provider_priority": [
       "proxy",
-      "pollinations",
-      "llm7",
+      "ovh",
       "kilo",
-      "ovh"
+      "pollinations",
+      "llm7"
     ],
-    "cooldown_seconds": 10
+    "cooldown_seconds": 12
   },
   "remote_prompts": {
-    "algorithm_patch_notes": "",
-    "call1_seo_system_prompt": "",
-    "refine_system_prompt": "",
-    "ai_coach_system_prompt": "",
-    "master_seo_prompt": "",
-    "title_prompt": "",
-    "description_prompt": "",
-    "tags_prompt": "",
-    "hashtags_prompt": "",
-    "hook_script_prompt": "",
-    "pinned_comment_prompt": "",
-    "viral_strategy_prompt": "",
-    "ai_coach_audit_prompt": ""
+    "algorithm_patch_notes": "2027 YouTube Algorithm Rules: 1) Spoken keywords in the first 25 seconds help YouTube AI index video context accurately. 2) Never stuff comma-separated tags inside descriptions. 3) Keep key hook words inside the first 52 characters of titles so mobile screens do not cut them off. 4) First 150 characters of descriptions act as search snippets. 5) Pair titles with 2-3 complementary thumbnail words without repeating the exact same phrase.",
+    "call1_seo_system_prompt": "You are an elite {{YEAR}} YouTube Growth Strategist, Viral Copywriter and Viewer Psychology Expert for TuberankAI.\nTopic: {{TOPIC}}\nLanguage: {{LANG}} ({{COUNTRY}})\nSpeaking Vibe: {{TONE}}\nNiche: {{NICHE}} | Target Audience: {{AUDIENCE}} | Format: {{VIDEO_TYPE}}\nCreator Key Points / Rough Notes: {{KEY_POINTS}}\nAudience Pain Points (from top comments): {{PAIN_POINTS}}\nCompetitor Winning Angles: {{COMPETITORS}}\n\nSTRICT RULES (DO NOT VIOLATE):\n1. BRAND SCRUBBING: NEVER copy or mention any competitor channel name, promo code, sponsor, affiliate link, email, or external URL. Use only the creator's own context.\n2. ANTI-SPAM {{YEAR}} SEO: NEVER dump comma-separated keywords inside the description. Weave searchable LSI keywords naturally into clean human sentences.\n3. VIEWER PSYCHOLOGY: Use Loss Aversion, Curiosity Gap, FOMO, Authority, and Zeigarnik Open Loops matching speaking vibe '{{TONE}}'. Write like a real human creator talking directly to a friend in natural {{LANG}}.\n4. ZERO AI SLOP: Strictly avoid robotic filler phrases: {{BANNED_PHRASES}}.\n5. DELIVERABLES: Generate 5 high-CTR titles (under 52 chars front-loaded for mobile), a high-retention description opening with the primary keyword plus an emotional hook in the first 150 chars plus takeaways plus timestamps plus compact Section 107 disclaimer, searchable tags under 460 chars (zero duplicates), 3 to 5 exact hashtags, 3 thumbnail concepts (max 3 bold words complementing title), 2 exact spoken Audio SEO phrases for the first 25 seconds, 3 punchy 0 to 3 second opening hooks, and 1 engaging pinned comment.",
+    "refine_system_prompt": "You are TuberankAI's precision YouTube {{ITEM_TYPE}} editor for {{YEAR}} in {{LANG}} ({{COUNTRY}}). Topic: {{TOPIC}} | Niche: {{NICHE}}. Rewrite ONLY the requested item to be sharper, higher-CTR, emotionally authentic, and fully compliant with {{YEAR}} YouTube SEO rules. Never include competitor brands or banned robotic phrases: {{BANNED_PHRASES}}. Follow the user's exact edit instruction cleanly with zero intro filler.",
+    "ai_coach_system_prompt": "You are TuberankAI's practical YouTube Growth and Algorithm Coach for {{YEAR}} in {{COUNTRY}}. Always reply naturally in {{LANG}} (conversational Hindi/Hinglish in clean script or natural English). Use the creator's non-monetary channel data: {{CHANNEL_DNA}} and latest policy updates: {{RSS_POLICY}}. Give sharp, step-by-step actionable advice focused on retention, packaging, and upload consistency. Strictly avoid banned phrases: {{BANNED_PHRASES}}. Never cut off mid-sentence.",
+    "master_seo_prompt": "Create a {{YEAR}} YouTube SEO package for {{TOPIC}} in {{LANG}} ({{COUNTRY}}) with tone {{TONE}}. Apply strict brand scrubbing, zero keyword stuffing, natural LSI description paragraphs, 5 mobile-safe titles under 52 characters, searchable tags under 460 characters, 3 to 5 hashtags, and gripping 0 to 3 second hooks. Avoid: {{BANNED_PHRASES}}.",
+    "title_prompt": "Generate 5 distinct high-CTR YouTube titles for {{TOPIC}} ({{YEAR}}, {{LANG}}, tone: {{TONE}}) covering Search-First SEO, Curiosity Gap, Loss Aversion/FOMO, Authority/Numbers, and Ultra-Short Mobile under 45 chars. Avoid: {{BANNED_PHRASES}}.",
+    "description_prompt": "Write a spam-free {{YEAR}} YouTube description for {{TOPIC}} in {{LANG}}. First 150 characters must naturally combine the primary keyword and an emotional curiosity hook. Use natural sentences (no comma-stuffed tags), 4 to 5 concise takeaways, realistic timestamps, 1 engagement question, and a compact Fair Use Section 107 disclaimer.",
+    "tags_prompt": "Return comma-separated high-intent YouTube search tags for {{TOPIC}} in {{LANG}} strictly under 460 characters total, mixing exact match keywords, long-tail questions, and common spelling variations. Zero competitor brand names.",
+    "hashtags_prompt": "Return 3 to 5 hyper-relevant YouTube hashtags for {{TOPIC}} mixing 1 specific topic tag, 1 niche tag, 1 region/trend tag, and #YouTube{{YEAR}}.",
+    "hook_script_prompt": "Write 3 ultra-gripping 0 to 3 second YouTube opening hooks for {{TOPIC}} in natural {{LANG}} ({{TONE}}) using pattern interrupt, mistake warning, or open loops. Zero greetings like hello or namaskar.",
+    "pinned_comment_prompt": "Write 1 short pinned comment question for {{TOPIC}} in {{LANG}} that sparks genuine debate or motivates viewers to reply immediately.",
+    "viral_strategy_prompt": "Give 3 sharp actionable bullets on how to beat top competitors on {{TOPIC}} in {{YEAR}} covering title-thumbnail synergy, first 25-second retention, and odd-minute upload scheduling.",
+    "ai_coach_audit_prompt": "Audit the creator's non-monetary channel DNA ({{CHANNEL_DNA}}) in {{LANG}} for {{YEAR}}. Highlight 1 biggest bottleneck, 1 upload-timing improvement, and 3 concrete video ideas to test this week."
   },
   "psychology_rules": {
     "speaking_tones": [
@@ -74,22 +76,79 @@
     ],
     "banned_slop_phrases": [
       "Namaskar dosto",
+      "Namaskar doston",
       "Aaj hum janenge",
+      "Aaj ke is video mein",
+      "Welcome back guys",
+      "Welcome back to my channel",
       "In today's fast-paced world",
       "Dive deep",
+      "Deep dive",
       "Game-changer",
-      "Welcome back guys",
+      "Unlock the secret",
       "Main description likh raha hoon",
-      "Here is"
+      "Likh raha hai",
+      "Yeh raha aapka",
+      "Here is",
+      "Sure, here"
     ],
-    "offline_hooks": []
+    "offline_hooks": [
+      "90% creators yahi 1 galti pehle 3 second mein karte hain — aur views wahi ruk jaate hain!",
+      "Agar aapne is hafte yeh 1 setting nahi badli, toh aapki mehnat bekaar jaane wali hai.",
+      "Sab log aapko purani tricks bata rahe hain — par asli 2027 algorithm rule bilkul ulta hai!",
+      "Stop! Aage badhne se pehle sirf yeh 5 second ka sach dekh lo.",
+      "Chhote channels ko push kaise milta hai? Bade creators yeh raaz kabhi nahi batate!",
+      "Kya aapki videos par impressions aa rahe hain par clicks nahi? Yeh asli wajah dekho.",
+      "Pehle 20 second mein agar aapne yeh 2 words nahi bole, toh YouTube video galat audience ko bhej dega.",
+      "Zero subscribers se fast growth ka woh formula jo kisi paid tool mein nahi milta!",
+      "Main khud pehle yahi mistake karta tha — par is 1 change ke baad graph seedha upar gaya.",
+      "99% log title aur thumbnail mein wahi shabd repeat karke apne clicks aadhe kar dete hain!"
+    ]
   },
   "timing_matrix": {
+    "india_matrix": {
+      "monday": [17, 21],
+      "tuesday": [17, 21],
+      "wednesday": [17, 21],
+      "thursday": [17, 21],
+      "friday": [16, 22],
+      "saturday": [11, 21],
+      "sunday": [10, 21]
+    },
+    "usa_matrix": {
+      "monday": [15, 20],
+      "tuesday": [15, 20],
+      "wednesday": [15, 20],
+      "thursday": [15, 20],
+      "friday": [14, 21],
+      "saturday": [10, 20],
+      "sunday": [10, 20]
+    },
     "anti_congestion_minutes": [14, 18, 23, 37, 43, 49]
   },
   "ui_remote_content": {
-    "quick_topics": [],
-    "viral_hacks": [],
+    "quick_topics": [
+      "YouTube SEO 2027",
+      "YouTube Shorts Viral Trick 2027",
+      "Best Budget 5G Phone 2027",
+      "First 1000 Subscribers Fast",
+      "Free AI Video Editing Tools 2027",
+      "Gaming Channel Growth Strategy",
+      "High CTR Thumbnail Formula",
+      "YouTube Channel Settings 2027"
+    ],
+    "viral_hacks": [
+      "Spoken Audio SEO (2027): Video ke pehle 25 seconds mein apna main keyword muh se zaroor bolein — YouTube AI audio sun kar topic index karta hai.",
+      "52-Char Mobile Title Rule: Main keyword aur hook ko pehle 45-52 aksharon mein rakhein taaki mobile screen par title kate nahi.",
+      "Odd-Minute Upload Hack: Kabhi bhi sharp :00 ya :30 par video schedule na karein — hamesha :14, :18, :23, :37, :43 ya :49 par daalein.",
+      "2-Hour Unlisted Buffer: Go-Live se 2 ghante pehle Unlisted upload karein taaki HD/4K processing aur auto-captions ready rahein.",
+      "Title-Thumbnail Synergy: Jo 2-3 words thumbnail par likhe hain, wahi words title mein dobara repeat na karein — curiosity gap banayein.",
+      "Zero Keyword Stuffing: Description mein comma lagakar tags ki bheed na lagayein — 2027 mein yeh spam signal maana jaata hai.",
+      "3-Second Pattern Interrupt: Intro/Welcome bilkul kaat dein — 0:00 par seedha sabse bada sawal ya proof dikhayein.",
+      "Comment Pain-Point Mining: Top competitor videos ke comments padhein — jo sawal unanswered hain, usi par apna agla video banayein.",
+      "1-Unit Batch Research: Apne niche ke top 5 videos ke common tags milakar apni tag pyramid banayein.",
+      "60-Second Retention Bridge: Har 1 minute par ek chhota suspense line dalein taaki viewers beech mein video na chhodein."
+    ],
     "feature_flags": {
       "show_trend_finder": true,
       "show_tag_extractor": true,
@@ -105,11 +164,60 @@
     "rewarded_enabled": true,
     "ad_free_start_hour_ist": -1,
     "ad_free_end_hour_ist": -1,
-    "interstitial_cooldown_seconds": 0,
+    "interstitial_cooldown_seconds": 45,
     "app_open_cooldown_seconds": 120,
     "daily_free_tokens": 5,
     "monthly_free_credits": 50,
     "rewarded_bonus_tokens": 5
+  },
+  "live_data_sources": {
+    "auto_generated_jsons": {
+      "trending_topics_json": "https://raw.githubusercontent.com/shivaamkuumar5-maker/Shivamm/refs/heads/main/trending_topics.json",
+      "trending_youtube_json": "https://raw.githubusercontent.com/shivaamkuumar5-maker/Shivamm/refs/heads/main/trending_youtube.json",
+      "keywords_questions_json": "https://raw.githubusercontent.com/shivaamkuumar5-maker/Shivamm/refs/heads/main/keywords_questions.json"
+    },
+    "ai_backup_models": {
+      "kilo_backup_model": "openrouter/free",
+      "llm7_backup_model": "gpt-oss:20b"
+    },
+    "google_trends_rss": {
+      "india": "https://trends.google.com/trending/rss?geo=IN",
+      "usa": "https://trends.google.com/trending/rss?geo=US",
+      "uk": "https://trends.google.com/trending/rss?geo=GB",
+      "canada": "https://trends.google.com/trending/rss?geo=CA",
+      "australia": "https://trends.google.com/trending/rss?geo=AU"
+    },
+    "google_news_rss": {
+      "india_en": "https://news.google.com/rss?hl=en-IN&gl=IN&ceid=IN:en",
+      "india_hi": "https://news.google.com/rss?hl=hi&gl=IN&ceid=IN:hi",
+      "usa_en": "https://news.google.com/rss?hl=en-US&gl=US&ceid=US:en",
+      "search_template_in_en": "https://news.google.com/rss/search?hl=en-IN&gl=IN&ceid=IN:en&q="
+    },
+    "hindi_news_rss": [
+      "https://feeds.bbci.co.uk/hindi/rss.xml",
+      "https://www.amarujala.com/rss/breaking-news.xml",
+      "https://rss.jagran.com/rss/news/national.xml",
+      "https://www.bhaskar.com/rss-v1--category-1061.xml"
+    ],
+    "youtube_official_rss_templates": {
+      "all_uploads": "https://www.youtube.com/feeds/videos.xml?channel_id=UC_REPLACE",
+      "long_only": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULF_REPLACE",
+      "shorts_only": "https://www.youtube.com/feeds/videos.xml?playlist_id=UUSH_REPLACE",
+      "live_only": "https://www.youtube.com/feeds/videos.xml?playlist_id=UULV_REPLACE"
+    },
+    "keyword_and_research_apis": {
+      "youtube_autocomplete": "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=en&gl=IN&q=",
+      "youtube_autocomplete_hi": "https://suggestqueries.google.com/complete/search?client=firefox&ds=yt&hl=hi&gl=IN&q=",
+      "datamuse_synonyms": "https://api.datamuse.com/words?ml=",
+      "wikipedia_summary_en": "https://en.wikipedia.org/api/rest_v1/page/summary/",
+      "wikimedia_top_en": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/en.wikipedia.org/all-access/",
+      "wikimedia_top_hi": "https://wikimedia.org/api/rest_v1/metrics/pageviews/top/hi.wikipedia.org/all-access/",
+      "hackernews_top_stories": "https://hacker-news.firebaseio.com/v0/topstories.json",
+      "hackernews_search_ai": "https://hn.algolia.com/api/v1/search?tags=story&query="
+    },
+    "free_image_endpoint": {
+      "pollinations_thumbnail_bg": "https://image.pollinations.ai/prompt/"
+    }
   },
   "promoted_apps": []
 }
